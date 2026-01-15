@@ -1,0 +1,114 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+}
+
+:root {
+   color: greenyellow;
+}
+
+body{
+  background-color: black;
+  min-height: 100vh;
+  font-family: "Funnel Sans", sans-serif;
+  display: grid;
+  place-content: center;
+  margin: 0;
+  position: relative;
+height: 100%;
+  
+}
+.background { 
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  video{
+    object-fit: cover;
+  }
+
+  
+}
+.card{
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.1)
+  );
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  color: white;
+  padding: 2rem;
+  max-width: 400px;
+  text-align: center;
+  border-radius: .75rem;
+  
+}
+.card img{
+  margin-bottom: .5rem;
+  width: 75px;
+  border-radius: 50%;
+  
+}
+
+.card h1{
+  font-size: 1.75rem;
+
+}
+
+.card .location {
+color: white;
+margin: 2rem 0 1.5rem;
+font-weight: 700;
+font-size: 25px;
+align-items: center;
+}
+
+.card ul{
+  margin-top: 1.75rem;
+
+}
+
+.card ul li:not(:last-child){
+  margin-bottom: 1rem;
+}
+
+.card ul li a {
+  display: block;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.35),
+    rgba(255, 255, 255, 0.1)
+  );
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  color: white;
+  padding: 1rem;
+  font-weight: 600;
+  border-radius: .5rem;
+
+}
+
+.card ul li a:hover {
+background: linear-gradient(
+    135deg,
+    rgba(24, 152, 7, 0.35),
+    rgba(255, 255, 255, 0.1)
+  );
+color: black;
+scale: 1.1;
+transition: all 100ms ease-in-out;
+}
